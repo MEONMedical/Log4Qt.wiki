@@ -22,5 +22,5 @@ Requirements
 * LogStream (qDebug()-style log messages appending)
 * MainThreadAppender (Proxy appender for sending log messages through event loop)
 * Add XMLLayout to support apache chainsaw
-* Add DailyFileAppender which generates a logfile for each day (add current date formatted to the filename).
-* Add binary logger stuff. Register it. Make Level functions inline again.
+* Add DailyFileAppender which generates a logfile for each day (add current date formatted to the filename)
+* Add binary logger stuff
