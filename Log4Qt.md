@@ -7,7 +7,7 @@ This Log4Qt repository is a clone of the Log4Qt repository from https://gitoriou
 http://log4qt.sourceforge.net/
 Log4Qt is a C++ port of the Apache Software Foundation Log4j package using the Trolltech Qt Framework. It is intended to be used by open source and commercial Qt projects.
 
-Requirements
+## Requirements
 * Minimum Qt version required Qt5.5.
 * C++11
 
@@ -23,4 +23,4 @@ Requirements
 * MainThreadAppender (Proxy appender for sending log messages through event loop)
 * Add XMLLayout to support apache chainsaw
 * Add DailyFileAppender which generates a logfile for each day (add current date formatted to the filename)
-* Add binary logger stuff
+* Add binary logger
