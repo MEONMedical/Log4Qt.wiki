@@ -11,6 +11,9 @@ Log4Qt is a C++ port of the Apache Software Foundation Log4j package using the T
 * Minimum Qt version required Qt5.5.
 * C++11
 
+## License
+Apache License 2, Version 2.0
+
 ## Additional features
 
 * SimpleTimeLayout (“dd.MM.yyyy hh:mm [Thread] Level Logger Message”)
